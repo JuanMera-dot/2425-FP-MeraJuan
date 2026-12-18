@@ -6,6 +6,6 @@ Repositorio con mis primeros ejercicios y prácticas en Python, desarrollados pa
 ## Contenido del repositorio
 - **Carpetas `Semana 11` a `Semana 16`:** Prácticas semanales progresivas aplicando condicionales, ciclos, funciones, listas y diccionarios en Python.
 - 
-## 🛠️ Tecnología utilizada
+## Tecnología utilizada
 - **Lenguaje:** Python 3
  
